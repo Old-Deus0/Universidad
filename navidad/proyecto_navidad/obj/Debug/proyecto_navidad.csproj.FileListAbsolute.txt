@@ -1,0 +1,10 @@
+C:\aplicaciones_fjd_2026\navidad\proyecto_navidad\bin\Debug\proyecto_navidad.exe.config
+C:\aplicaciones_fjd_2026\navidad\proyecto_navidad\bin\Debug\proyecto_navidad.exe
+C:\aplicaciones_fjd_2026\navidad\proyecto_navidad\bin\Debug\proyecto_navidad.pdb
+C:\aplicaciones_fjd_2026\navidad\proyecto_navidad\obj\Debug\proyecto_navidad.csproj.AssemblyReference.cache
+C:\aplicaciones_fjd_2026\navidad\proyecto_navidad\obj\Debug\proyecto_navidad.Form1.resources
+C:\aplicaciones_fjd_2026\navidad\proyecto_navidad\obj\Debug\proyecto_navidad.Properties.Resources.resources
+C:\aplicaciones_fjd_2026\navidad\proyecto_navidad\obj\Debug\proyecto_navidad.csproj.GenerateResource.cache
+C:\aplicaciones_fjd_2026\navidad\proyecto_navidad\obj\Debug\proyecto_navidad.csproj.CoreCompileInputs.cache
+C:\aplicaciones_fjd_2026\navidad\proyecto_navidad\obj\Debug\proyecto_navidad.exe
+C:\aplicaciones_fjd_2026\navidad\proyecto_navidad\obj\Debug\proyecto_navidad.pdb
